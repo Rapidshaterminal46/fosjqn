@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": "adaq-factor-reference-vectors@1.0.0",
+  "journeys": {
+    "cn-a-share-time-series": {
+      "marketContext": {
+        "venue": "sse",
+        "assetClass": "equity-cn",
+        "barInterval": "1d",
+        "priceBasis": "adjusted-total-return",
+        "valuationCurrency": "CNY",
+        "pointInTimeUniverseId": "cn-a-share-reference"
+      },
+      "candidateHash": "14fa4eb489f601ecd94b9c1871007e76625040739ecccd80e2b5616d39c4aee8",
+      "featurePlanHash": "fb9d1ba4c942ffaae90453d298ce14319d6b5cf3d0bd59bb4a244f6b4cb819e3",
+      "datasetId": "ea0f9abf7034d47f0a5797e7faac8fdb47612466c257ef763a9e8221b6bed581",
+      "protocolHash": "748c734d11368842f8665b779ba589527b22340653104896e8f2fab196354da1",
+      "evidenceState": "out-of-sample",
+      "metricDigest": "9cc5e90576681b8582025f49c83558ef05aa00a942c7c140bb4e20b37443c72a",
+      "targetUnavailable": [
+        {
+          "instrumentId": "600000.SH",
+          "observationTimeMs": 604800000,
+          "horizonBars": 1,
+          "reason": "missing-close"
+        },
+        {
+          "instrumentId": "600000.SH",
+          "observationTimeMs": 691200000,
+          "horizonBars": 1,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "600000.SH",
+          "observationTimeMs": 518400000,
+          "horizonBars": 2,
+          "reason": "missing-close"
+        },
+        {
+          "instrumentId": "600000.SH",
+          "observationTimeMs": 604800000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "600000.SH",
+          "observationTimeMs": 691200000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        }
+      ],
+      "metrics": [
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "coverage",
+          "value": 0.5,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "missingness",
+          "value": 0.5,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "sample-count",
+          "value": 3.0,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "ic",
+          "value": 0.197152894561,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "rank-ic",
+          "value": 0.5,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH-top-only",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH-top-minus-bottom",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH-turnover",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "turnover",
+          "value": null,
+          "undefinedReason": "not-applicable",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 2,
+          "lens": "temporal",
+          "metric": "coverage",
+          "value": 0.33333333333299997,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 2,
+          "lens": "temporal",
+          "metric": "missingness",
+          "value": 0.666666666667,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 2,
+          "lens": "temporal",
+          "metric": "sample-count",
+          "value": 2.0,
+          "undefinedReason": null,
+          "sampleCount": 2
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 2,
+          "lens": "temporal",
+          "metric": "ic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 2
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH",
+          "horizonBars": 2,
+          "lens": "temporal",
+          "metric": "rank-ic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 2
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH-top-only",
+          "horizonBars": 2,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 2
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH-top-minus-bottom",
+          "horizonBars": 2,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 2
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "600000.SH-turnover",
+          "horizonBars": 2,
+          "lens": "economic",
+          "metric": "turnover",
+          "value": null,
+          "undefinedReason": "not-applicable",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "600000.SH",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "decay",
+          "value": null,
+          "undefinedReason": "no-eligible-observations",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "600000.SH",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "stability",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 1
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "600000.SH",
+          "horizonBars": 2,
+          "lens": "temporal",
+          "metric": "decay",
+          "value": null,
+          "undefinedReason": "no-eligible-observations",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "600000.SH",
+          "horizonBars": 2,
+          "lens": "temporal",
+          "metric": "stability",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 0
+        }
+      ],
+      "checks": {
+        "corporate-action-evidence-is-verified": true,
+        "engine-identity-stays-distinct": true,
+        "factor-abi-v1-reset": true,
+        "malformed-evidence-reset": true,
+        "missing-close-is-typed": true,
+        "nonfinite-output-rejected": true,
+        "report-validates": true,
+        "scheduled-closure-is-not-a-bar-gap": true,
+        "target-availability-remains-causal": true
+      }
+    },
+    "okx-spot-time-series": {
+      "marketContext": {
+        "venue": "okx",
+        "assetClass": "crypto-spot",
+        "barInterval": "1h",
+        "priceBasis": "unadjusted",
+        "valuationCurrency": "USDT",
+        "pointInTimeUniverseId": "okx-spot-reference"
+      },
+      "candidateHash": "5d6e64b6e54f29252a058862c77a6784c2c7471b4567a5cd13dabba2df64098e",
+      "featurePlanHash": "fb9d1ba4c942ffaae90453d298ce14319d6b5cf3d0bd59bb4a244f6b4cb819e3",
+      "datasetId": "261a7cb0637e96041ad184e38881ca112e56701db66e03abd47d9fae9424ccd9",
+      "protocolHash": "d76f10e690c094a539bfd6d6c19adbad646321df769d54086ee786607fd533ed",
+      "evidenceState": "out-of-sample",
+      "metricDigest": "b00ccee36a7d4f3ae71bc237e9da8ea4a24e4efa468ee83ff18b17a5e9fff45a",
+      "targetUnavailable": [
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 7200000,
+          "horizonBars": 1,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 10800000,
+          "horizonBars": 1,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 39600000,
+          "horizonBars": 1,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 0,
+          "horizonBars": 3,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 3600000,
+          "horizonBars": 3,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 7200000,
+          "horizonBars": 3,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 10800000,
+          "horizonBars": 3,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 32400000,
+          "horizonBars": 3,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 36000000,
+          "horizonBars": 3,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 39600000,
+          "horizonBars": 3,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 0,
+          "horizonBars": 5,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 3600000,
+          "horizonBars": 5,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 7200000,
+          "horizonBars": 5,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 10800000,
+          "horizonBars": 5,
+          "reason": "bar-gap"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 25200000,
+          "horizonBars": 5,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 28800000,
+          "horizonBars": 5,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 32400000,
+          "horizonBars": 5,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 36000000,
+          "horizonBars": 5,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BTC-USDT",
+          "observationTimeMs": 39600000,
+          "horizonBars": 5,
+          "reason": "insufficient-coverage"
+        }
+      ],
+      "metrics": [
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "coverage",
+          "value": 0.75,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "missingness",
+          "value": 0.25,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "sample-count",
+          "value": 6.0,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "ic",
+          "value": 0.595975176948,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "rank-ic",
+          "value": 0.371428571429,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-top-only",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "economic",
+          "value": 0.016518018018,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-top-minus-bottom",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "economic",
+          "value": 0.005539132124,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-turnover",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "turnover",
+          "value": null,
+          "undefinedReason": "not-applicable",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 3,
+          "lens": "temporal",
+          "metric": "coverage",
+          "value": 0.5,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 3,
+          "lens": "temporal",
+          "metric": "missingness",
+          "value": 0.5,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 3,
+          "lens": "temporal",
+          "metric": "sample-count",
+          "value": 4.0,
+          "undefinedReason": null,
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 3,
+          "lens": "temporal",
+          "metric": "ic",
+          "value": 0.779801054686,
+          "undefinedReason": null,
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 3,
+          "lens": "temporal",
+          "metric": "rank-ic",
+          "value": 0.19999999999999998,
+          "undefinedReason": null,
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-top-only",
+          "horizonBars": 3,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-top-minus-bottom",
+          "horizonBars": 3,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-turnover",
+          "horizonBars": 3,
+          "lens": "economic",
+          "metric": "turnover",
+          "value": null,
+          "undefinedReason": "not-applicable",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 5,
+          "lens": "temporal",
+          "metric": "coverage",
+          "value": 0.375,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 5,
+          "lens": "temporal",
+          "metric": "missingness",
+          "value": 0.625,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 5,
+          "lens": "temporal",
+          "metric": "sample-count",
+          "value": 3.0,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 5,
+          "lens": "temporal",
+          "metric": "ic",
+          "value": 0.927111439142,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT",
+          "horizonBars": 5,
+          "lens": "temporal",
+          "metric": "rank-ic",
+          "value": 1.0,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-top-only",
+          "horizonBars": 5,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-top-minus-bottom",
+          "horizonBars": 5,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "BTC-USDT-turnover",
+          "horizonBars": 5,
+          "lens": "economic",
+          "metric": "turnover",
+          "value": null,
+          "undefinedReason": "not-applicable",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "BTC-USDT",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "decay",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 1
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "BTC-USDT",
+          "horizonBars": 1,
+          "lens": "temporal",
+          "metric": "stability",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 1
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "BTC-USDT",
+          "horizonBars": 3,
+          "lens": "temporal",
+          "metric": "decay",
+          "value": 0.183825877739,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "BTC-USDT",
+          "horizonBars": 3,
+          "lens": "temporal",
+          "metric": "stability",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 1
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "BTC-USDT",
+          "horizonBars": 5,
+          "lens": "temporal",
+          "metric": "decay",
+          "value": 0.331136262195,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "BTC-USDT",
+          "horizonBars": 5,
+          "lens": "temporal",
+          "metric": "stability",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 1
+        }
+      ],
+      "checks": {
+        "bar-gap-restarts-evidence": true,
+        "engine-identity-stays-distinct": true,
+        "factor-abi-v1-reset": true,
+        "malformed-evidence-reset": true,
+        "multi-horizon-decay-and-stability-retained": true,
+        "nonfinite-output-rejected": true,
+        "report-validates": true,
+        "warmup-preserved": true
+      }
+    },
+    "us-equity-cross-sectional": {
+      "marketContext": {
+        "venue": "nyse",
+        "assetClass": "us-equity",
+        "barInterval": "1d",
+        "priceBasis": "unadjusted",
+        "valuationCurrency": "USD",
+        "pointInTimeUniverseId": "us-equity-pit-reference"
+      },
+      "candidateHash": "aefa48b74ff2e28f1db5807edb7848907559a17edb3c061c174d8c7b440f5a62",
+      "featurePlanHash": "fa9fe90c4e113748a05bf3fa74b5e6061d6ecfd5562a826d825d07e01d9d0481",
+      "datasetId": "5017609cf39d91247591ed0b885ebbdad1aec70b6114d777a95cda2b2723a08b",
+      "protocolHash": "095887051b04ff39e0e24df4e73cee144b5bcbe29ab1da307aa699f1bdc7277f",
+      "evidenceState": "out-of-sample",
+      "metricDigest": "56ae8d18519c63a3cfab978bc5da6e22112694e1119580ae6b73fccc2e02b30a",
+      "targetUnavailable": [
+        {
+          "instrumentId": "AAA",
+          "observationTimeMs": 604800000,
+          "horizonBars": 1,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BBB",
+          "observationTimeMs": 604800000,
+          "horizonBars": 1,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "CCC",
+          "observationTimeMs": 604800000,
+          "horizonBars": 1,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "DDD",
+          "observationTimeMs": 604800000,
+          "horizonBars": 1,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "EEE",
+          "observationTimeMs": 604800000,
+          "horizonBars": 1,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "AAA",
+          "observationTimeMs": 518400000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "AAA",
+          "observationTimeMs": 604800000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BBB",
+          "observationTimeMs": 518400000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "BBB",
+          "observationTimeMs": 604800000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "CCC",
+          "observationTimeMs": 518400000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "CCC",
+          "observationTimeMs": 604800000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "DDD",
+          "observationTimeMs": 518400000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "DDD",
+          "observationTimeMs": 604800000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "EEE",
+          "observationTimeMs": 518400000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        },
+        {
+          "instrumentId": "EEE",
+          "observationTimeMs": 604800000,
+          "horizonBars": 2,
+          "reason": "insufficient-coverage"
+        }
+      ],
+      "metrics": [
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "cross-sectional",
+          "metric": "coverage",
+          "value": 0.7999999999999999,
+          "undefinedReason": null,
+          "sampleCount": 25
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "cross-sectional",
+          "metric": "missingness",
+          "value": 0.19999999999999998,
+          "undefinedReason": null,
+          "sampleCount": 25
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "cross-sectional",
+          "metric": "sample-count",
+          "value": 20.0,
+          "undefinedReason": null,
+          "sampleCount": 20
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "cross-sectional",
+          "metric": "ic",
+          "value": 0.96313420916,
+          "undefinedReason": null,
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "cross-sectional",
+          "metric": "rank-ic",
+          "value": 0.974679434481,
+          "undefinedReason": null,
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "neutralized",
+          "metric": "neutralized",
+          "value": -0.368486553688,
+          "undefinedReason": null,
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "top-only",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "top-minus-bottom",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "top-only",
+          "horizonBars": 1,
+          "lens": "economic",
+          "metric": "turnover",
+          "value": 0.0,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "regime-1",
+          "horizonBars": 1,
+          "lens": "regime",
+          "metric": "regime",
+          "value": 0.009570473567,
+          "undefinedReason": null,
+          "sampleCount": 4
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "regime-2",
+          "horizonBars": 1,
+          "lens": "regime",
+          "metric": "regime",
+          "value": 0.021494335427,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "regime-3",
+          "horizonBars": 1,
+          "lens": "regime",
+          "metric": "regime",
+          "value": 0.034387159467,
+          "undefinedReason": null,
+          "sampleCount": 8
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "cross-sectional",
+          "metric": "coverage",
+          "value": 0.6,
+          "undefinedReason": null,
+          "sampleCount": 25
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "cross-sectional",
+          "metric": "missingness",
+          "value": 0.39999999999999997,
+          "undefinedReason": null,
+          "sampleCount": 25
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "cross-sectional",
+          "metric": "sample-count",
+          "value": 15.0,
+          "undefinedReason": null,
+          "sampleCount": 15
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "cross-sectional",
+          "metric": "ic",
+          "value": 0.963828245745,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "cross-sectional",
+          "metric": "rank-ic",
+          "value": 0.974679434481,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "neutralized",
+          "metric": "neutralized",
+          "value": -0.365803010078,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "top-only",
+          "horizonBars": 2,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "top-minus-bottom",
+          "horizonBars": 2,
+          "lens": "economic",
+          "metric": "economic",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "top-only",
+          "horizonBars": 2,
+          "lens": "economic",
+          "metric": "turnover",
+          "value": 0.0,
+          "undefinedReason": null,
+          "sampleCount": 2
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "regime-1",
+          "horizonBars": 2,
+          "lens": "regime",
+          "metric": "regime",
+          "value": 0.019231954669,
+          "undefinedReason": null,
+          "sampleCount": 3
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "regime-2",
+          "horizonBars": 2,
+          "lens": "regime",
+          "metric": "regime",
+          "value": 0.043456610227,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "fold-1",
+          "variant": "regime-3",
+          "horizonBars": 2,
+          "lens": "regime",
+          "metric": "regime",
+          "value": 0.069936940054,
+          "undefinedReason": null,
+          "sampleCount": 6
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "cross-sectional",
+          "metric": "decay",
+          "value": null,
+          "undefinedReason": "no-eligible-observations",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "all",
+          "horizonBars": 1,
+          "lens": "cross-sectional",
+          "metric": "stability",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 1
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "cross-sectional",
+          "metric": "decay",
+          "value": null,
+          "undefinedReason": "no-eligible-observations",
+          "sampleCount": 0
+        },
+        {
+          "foldId": "aggregate",
+          "variant": "all",
+          "horizonBars": 2,
+          "lens": "cross-sectional",
+          "metric": "stability",
+          "value": null,
+          "undefinedReason": "insufficient-samples",
+          "sampleCount": 1
+        }
+      ],
+      "checks": {
+        "cross-sectional-economic-costs-are-present": true,
+        "cross-sectional-neutralization-is-present": true,
+        "cross-sectional-regime-is-present": true,
+        "engine-identity-stays-distinct": true,
+        "factor-abi-v1-reset": true,
+        "malformed-evidence-reset": true,
+        "missing-universe-member-rejected": true,
+        "nonfinite-output-rejected": true,
+        "permuted-universe-rejected": true,
+        "report-validates": true,
+        "unavailable-universe-member-is-retained": true
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+format = "adaq-lock-v1"
+runtime-profile = "adaq-python@1"
+sdk = "adaq-research-sdk@1"
+platform = "managed"
+dependencies = []

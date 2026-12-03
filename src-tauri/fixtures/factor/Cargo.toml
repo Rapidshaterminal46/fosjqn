@@ -1,0 +1,13 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "m1-factor-fixture"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+adaq-component-sdk = { path = "../../crates/adaq-component-sdk", features = ["factor"] }
+
+[lib]
+crate-type = ["cdylib"]
+
+[workspace]

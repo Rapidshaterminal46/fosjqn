@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+schema-version = "1.0.0"
+project-id = "py-factor-imperative-test"
+kind = "factor"
+mode = "imperative-python"
+entry-point = "project:create_project"

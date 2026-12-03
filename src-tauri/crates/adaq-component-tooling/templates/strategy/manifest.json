@@ -1,0 +1,21 @@
+{
+  "manifestSchemaVersion": "1.0.0",
+  "componentId": "{{component_id}}",
+  "version": "0.1.0",
+  "name": "{{display_name}}",
+  "kind": "strategy",
+  "sdkVersion": "{{sdk_version}}",
+  "abiVersion": "1.0.0",
+  "featureSlots": [
+    {
+      "name": "forecast-probability",
+      "source": {
+        "kind": "signal",
+        "predictionKind": {"kind": "probability"},
+        "forecastTarget": {"kind": "builtin", "target": "future-close-up"},
+        "valueScale": {"kind": "probability"},
+        "horizonBars": 1
+      }
+    }
+  ]
+}

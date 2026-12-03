@@ -1,0 +1,34 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "adaq-feature-engine"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Tauri-independent feature engineering contracts for ADAQ"
+build = "build.rs"
+
+[features]
+default = []
+deferred-equity = ["adaq-data-core/deferred-equity"]
+
+[dependencies]
+adaq-data-core = { path = "../adaq-data-core", default-features = false }
+adaq-indicator-engine = { path = "../adaq-indicator-engine" }
+arrow-array = "59.3"
+arrow-schema = "59.3"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+parquet = { version = "59.3", default-features = false, features = ["arrow", "snap"] }
+rusqlite = { version = "0.40", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+# Canonical evidence hashes must preserve f64 bits regardless of feature unification.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.11"
+rust_decimal = "1"
+uuid = { version = "1", features = ["serde", "v4"] }
+
+[build-dependencies]
+sha2 = "0.11"
+
+[dev-dependencies]
+libc = "0.2"
+tempfile = "3"

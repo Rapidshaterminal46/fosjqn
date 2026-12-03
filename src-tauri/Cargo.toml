@@ -1,0 +1,108 @@
+[package]
+authors = ["TONy Wu"]
+description = "AI Quant Trading"
+documentation = "https://docs.rs/adaq-trading-crypto"
+edition = "2024"
+homepage = "https://github.com/tonywxx/adaq"
+keywords = ["quant-trading", "crypto", "exchange", "prediction-market", "stock-market"]
+license = "Apache-2.0"
+name = "adaq"
+repository = "https://github.com/tonywxx/adaq"
+version = "1.0.0"
+
+[workspace]
+members = [
+  "crates/adaq-data-core",
+  "crates/adaq-data-pipeline",
+  "crates/adaq-backtest-core",
+  "crates/adaq-component-sdk",
+  "crates/adaq-component-tooling",
+  "crates/adaq-factor-research",
+  "crates/adaq-feature-engine",
+  "crates/adaq-indicator-engine",
+  "crates/adaq-python-research",
+  "crates/adaq-paper-trading-core",
+  "crates/adaq-bot-runtime",
+  "crates/adaq-bot-worker",
+]
+resolver = "2"
+
+[features]
+default = []
+deferred-equity = ["adaq-data-core/deferred-equity", "adaq-data-pipeline/deferred-equity", "adaq-feature-engine/deferred-equity"]
+local-env-credentials = []
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+crate-type = ["staticlib", "cdylib", "rlib"]
+name = "adaq_lib"
+
+[build-dependencies]
+tauri-build = {version = "2", features = []}
+
+[dependencies]
+adaq-backtest-core = {path = "crates/adaq-backtest-core"}
+adaq-bot-runtime = {path = "crates/adaq-bot-runtime"}
+adaq-component-sdk = {path = "crates/adaq-component-sdk", features = ["host"]}
+adaq-component-tooling = {path = "crates/adaq-component-tooling"}
+adaq-data-core = {path = "crates/adaq-data-core", default-features = false}
+adaq-data-pipeline = {path = "crates/adaq-data-pipeline", default-features = false}
+adaq-factor-research = {path = "crates/adaq-factor-research"}
+adaq-feature-engine = {path = "crates/adaq-feature-engine"}
+adaq-indicator-engine = {path = "crates/adaq-indicator-engine"}
+adaq-paper-trading-core = {path = "crates/adaq-paper-trading-core"}
+adaq-python-research = {path = "crates/adaq-python-research"}
+adaq-trading-crypto = "1.1.2"
+arrow-array = "59.3"
+arrow-schema = "59.3"
+base64 = "0.23.1"
+bytes = "1"
+chrono = {version = "0.4", default-features = false, features = [
+  "std",
+  "clock",
+  "serde",
+]}
+hmac = "0.13"
+keyring = {version = "3", features = [
+  "apple-native",
+  "windows-native",
+  "sync-secret-service",
+  "crypto-rust",
+]}
+parquet = {version = "59.3", default-features = false, features = [
+  "arrow",
+  "snap",
+]}
+rand = "0.8"
+reqwest = {version = "0.13", default-features = false, features = [
+  "json",
+  "blocking",
+  "rustls",
+]}
+rusqlite = {version = "0.40", features = ["bundled"]}
+rust_decimal = "1"
+serde = {version = "1", features = ["derive"]}
+serde_json = "1"
+sha2 = "0.11"
+tauri = {version = "2", features = ["tray-icon"]}
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-http = "2"
+tauri-plugin-log = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-process = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-updater = "2"
+uuid = {version = "1.27.0", features = ["serde", "v4"]}
+zip = {version = "8", default-features = false, features = ["deflate"]}
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = {version = "0.61.2", features = ["Win32_Storage_FileSystem"]}
+
+[dev-dependencies]
+tauri = {version = "2", features = ["test"]}
+tokio = {version = "1", features = ["rt", "macros"]}

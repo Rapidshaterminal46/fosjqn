@@ -1,0 +1,6 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[project]
+name = "py-strategy-top-n-forecast"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = []

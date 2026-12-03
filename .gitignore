@@ -1,0 +1,57 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+tony/
+*.local
+.env
+.env.*
+.pnpm-store/
+.npm-cache/
+supabase/
+bak/
+.omx
+.tmp
+
+# Editor directories and files
+.vscode/*
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# AI related files
+.codegraph/
+.codex/
+.playwright-mcp/
+.cursor/
+.claude/
+.agent/
+.scratch/
+.qoder/
+.sisyphus/
+
+# Generated Component Model fixture outputs.
+src-tauri/fixtures/*/src/bindings.rs
+src-tauri/fixtures/*/target/
+src-tauri/binaries/
+.tokensave
+graphify-out/
+/docs/research/evidence/
+
+# Python Research contract-test outputs.
+__pycache__/
+*.py[cod]
+.venv/
+.pi/*

@@ -1,0 +1,20 @@
+{
+  "manifestSchemaVersion": "1.0.0",
+  "componentId": "11111111-1111-4111-8111-111111111111",
+  "version": "1.0.0",
+  "name": "Close Change Fixture",
+  "kind": "factor",
+  "sdkVersion": "0.1.0",
+  "abiVersion": "2.0.0",
+  "factorScope": "time-series",
+  "featureSlots": [{"name": "close", "source": {"kind": "market", "field": "close"}}, {"name": "base-volume", "source": {"kind": "market", "field": "base-volume"}}],
+  "parameters": [
+    {
+      "name": "period",
+      "parameterType": "integer",
+      "defaultValue": "1"
+    }
+  ],
+  "outputNames": ["close-change"],
+  "warmupBars": 1
+}
